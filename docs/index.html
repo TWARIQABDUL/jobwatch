@@ -7,18 +7,43 @@ input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px so
 article{background:#fff;border:1px solid #e0e4ea;border-radius:8px;padding:12px;margin:10px 0}
 h2{font-size:17px;margin:0 0 4px}.new{background:#16794c;color:#fff;border-radius:4px;padding:1px 6px;font-size:12px}
 small{color:#5b6676}
+button,select{font-size:14px;padding:8px 12px;border:1px solid #c5ccd6;border-radius:20px;background:#fff;color:#1c2430;max-width:100%}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}button[aria-pressed=true]{background:#1f4fbf;border-color:#1f4fbf;color:#fff}
 </style></head><body>
 <h1>My Job Search</h1>
 <p><small id="info">Loading...</small></p>
 <input id="q" placeholder="Search job title or institution" aria-label="Search jobs">
+<div class="bar" id="cats"></div>
+<div class="bar">
+<select id="org" aria-label="Employer"></select>
+<select id="sort" aria-label="Sort"><option value="new">Newest first</option><option value="end">Closing soon</option></select>
+</div>
+<p><small id="count"></small></p>
 <div id="list"></div>
 <p><a href="https://recruitment.mifotra.gov.rw/applicant/advertisements">Apply on MIFOTRA</a></p>
 <script>
-let jobs=[];
+let jobs=[],cat="All";
+// Categories are matched on words in the job title. Add your own words here.
+const CATS={
+  "All":/./,
+  "IT & Software":/\b(software|developer|programmer|systems?|information (communication |and )?technology|ict|it|data|database|network|cyber|digital|web)\b/i,
+  "Finance":/\b(account|accounts|accountant|finance|financial|audit|auditor|cashier|economist|monetary|capital markets|tax)\b/i,
+  "Legal":/\b(legal|law|legislative|registrar|counsel)\b/i,
+  "Admin & Office":/\b(administrat\w+|secretary|clerk|records|protocol|librarian|document\w+|inventory|translator)\b/i,
+  "Procurement":/\b(procurement|logistics)\b/i,
+  "Environment & Agriculture":/\b(environment\w*|ecosystem|agricultur\w+|natural resources|energy)\b/i,
+  "Trade & Customs":/\b(trade|customs|industrial|mergers|monopolies)\b/i,
+  "Communication":/\b(public relations|communications)\b/i
+};
 const el=(t,s,c)=>{const e=document.createElement(t);e.textContent=s;if(c)e.className=c;return e};
 function show(){
   const words=q.value.toLowerCase().split(/\s+/);
-  const found=jobs.filter(j=>words.every(w=>(j.title+" "+j.institution).toLowerCase().includes(w)));
+  const found=jobs.filter(j=>CATS[cat].test(j.title)&&(!org.value||j.institution===org.value)
+    &&words.every(w=>(j.title+" "+j.institution).toLowerCase().includes(w)));
+  if(sort.value==="end")found.sort((a,b)=>a.deadline.localeCompare(b.deadline));
+  else found.sort((a,b)=>b.first_seen.localeCompare(a.first_seen));
+  count.textContent=found.length+" of "+jobs.length+" jobs";
+  for(const b of cats.children)b.setAttribute("aria-pressed",b.dataset.cat===cat);
   list.replaceChildren(...found.map(j=>{
     const a=document.createElement("article"),h=el("h2",j.title+" ");
     if(Date.now()-Date.parse(j.first_seen)<864e5)h.append(el("span","NEW","new"));
@@ -29,6 +54,10 @@ function show(){
 fetch("jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   jobs=d.jobs.sort((a,b)=>b.first_seen.localeCompare(a.first_seen));
   info.textContent=d.checked_at?"Last checked: "+new Date(d.checked_at).toLocaleString():"Waiting for the first check";
+  cats.replaceChildren(...Object.keys(CATS).map(name=>{
+    const b=el("button",name+" ("+jobs.filter(j=>CATS[name].test(j.title)).length+")");
+    b.dataset.cat=name;b.onclick=()=>{cat=name;show()};return b}));
+  org.replaceChildren(new Option("All employers",""),...[...new Set(jobs.map(j=>j.institution))].sort().map(n=>new Option(n,n)));
   show()}).catch(()=>info.textContent="Could not load jobs.");
-q.oninput=show;
+q.oninput=show;org.onchange=show;sort.onchange=show;
 </script></body></html>
