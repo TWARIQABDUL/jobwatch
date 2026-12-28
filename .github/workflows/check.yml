@@ -1,0 +1,36 @@
+name: Check jobs
+on:
+  schedule:
+    - cron: "7 */5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: check-jobs
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && playwright install --with-deps chromium
+      - run: python check.py
+      - name: Save the list
+        run: |
+          git config user.name "job-bot"
+          git config user.email "job-bot@users.noreply.github.com"
+          git add docs/jobs.json
+          git diff --cached --quiet || (git commit -m "Update jobs" && git push)
+      - name: Tell me about new jobs
+        if: hashFiles('new.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "New jobs $(date -u +%F\ %H:%M) UTC" --body-file new.md
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: debug
+          path: debug.json
+          if-no-files-found: ignore
