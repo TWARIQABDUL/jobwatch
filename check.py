@@ -4,83 +4,67 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 URL = os.environ.get("JOBS_URL", "https://recruitment.mifotra.gov.rw/applicant/advertisements")
-TITLE = ("jobtitle", "positiontitle", "positionname", "postname", "jobname", "title", "position", "name")
-ORG = ("institutionname", "institution", "organisation", "organization", "employer", "company")
-DEADLINE = ("deadline", "closingdate", "enddate", "expirydate", "expirationdate", "applicationdeadline")
-POSTS = ("numberofposts", "numberofpositions", "noofposts", "posts", "vacancies")
+NEXT = ('.ant-pagination-next:not(.ant-pagination-disabled), .p-paginator-next:not([disabled]), '
+        'li.next:not(.disabled) a, li.page-item:not(.disabled) a[aria-label*="next" i], '
+        'button[aria-label*="next" i]:not([disabled]), button:has-text("Next"):not([disabled])')
 
-def norm(key):
-    return re.sub(r"[^a-z]", "", key.lower())
+def iso(text):
+    try:
+        return datetime.strptime(text, "%b %d, %Y").date().isoformat()
+    except ValueError:
+        return text
 
-def pick(item, names, depth=0):
-    """Return the first matching text value, looking inside nested objects too."""
-    keys = {norm(k): v for k, v in item.items()}
-    for n in names:
-        v = keys.get(n)
-        if isinstance(v, (str, int)) and str(v).strip():
-            return str(v).strip()
-        if isinstance(v, dict):
-            inner = pick(v, ("name", "title") + names, depth + 1)
-            if inner:
-                return inner
-    if depth < 1:
-        for v in keys.values():
-            if isinstance(v, dict):
-                found = pick(v, names, depth + 1) if names != TITLE else ""
-                if found:
-                    return found
-    return ""
-
-def lists_in(data):
-    if isinstance(data, list):
-        rows = [x for x in data if isinstance(x, dict)]
-        if rows:
-            yield rows
-        for x in data:
-            yield from lists_in(x)
-    elif isinstance(data, dict):
-        for x in data.values():
-            yield from lists_in(x)
-
-def extract(payloads):
-    """A job list is any list whose rows have a title AND a deadline or institution."""
-    jobs = {}
-    for data in payloads:
-        for rows in lists_in(data):
-            for row in rows:
-                title, org, end = pick(row, TITLE), pick(row, ORG), pick(row, DEADLINE)
-                if not title or not (end or org):
-                    continue
-                key = str(row.get("id") or hashlib.sha1(f"{title}|{org}|{end}".encode()).hexdigest()[:12])
-                jobs[key] = {"id": key, "title": title, "institution": org,
-                             "deadline": end[:10], "posts": pick(row, POSTS)}
-    return list(jobs.values())
+def extract(text):
+    """Read the job cards from the text shown on the page.
+    Each card is: title, institution, VIEW JOB PROFILE, ..., Posted on, date, Deadline, date."""
+    lines = [l.strip() for l in text.splitlines() if l.strip()]
+    marks = [i for i, l in enumerate(lines) if l.upper() == "VIEW JOB PROFILE" and i >= 2]
+    jobs = []
+    for n, i in enumerate(marks):
+        card = lines[i:marks[n + 1] - 2 if n + 1 < len(marks) else i + 15]
+        after = lambda label: next((card[k + 1] for k, l in enumerate(card[:-1]) if l.lower() == label), "")
+        title, org = lines[i - 2], lines[i - 1]
+        posted, end = iso(after("posted on")), iso(after("deadline"))
+        key = hashlib.sha1(f"{title}|{org}|{posted}".encode()).hexdigest()[:12]
+        jobs.append({"id": key, "title": title, "institution": org, "deadline": end, "posts": ""})
+    return jobs
 
 def capture():
     from playwright.sync_api import sync_playwright
-    payloads, seen = [], []
-    def on_response(r):
-        if "json" in r.headers.get("content-type", ""):
-            try:
-                payloads.append(r.json()); seen.append(r.url)
-            except Exception:
-                pass
+    found, text = {}, ""
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page()
-        page.on("response", on_response)
         page.goto(URL, wait_until="domcontentloaded", timeout=90000)
-        time.sleep(20)
-        text = page.inner_text("body")
+        try:
+            page.get_by_text("VIEW JOB PROFILE").first.wait_for(timeout=60000)
+        except Exception:
+            pass
+        time.sleep(5)
+        for _ in range(30):  # go through the pages of the list
+            text = page.inner_text("body")
+            fresh = [j for j in extract(text) if j["id"] not in found]
+            found.update({j["id"]: j for j in fresh})
+            button = page.locator(NEXT).first
+            if not fresh or not button.count():
+                break
+            try:
+                button.click(timeout=5000)
+            except Exception:
+                break
+            time.sleep(3)
+        total = re.search(r"NEW JOB ADVERTISEMENTS\s*\((\d+)\)", text, re.I)
+        if total and len(found) < int(total.group(1)):
+            print(f"WARNING: read {len(found)} of {total.group(1)} jobs. Send these lines to get it fixed:")
+            print(page.evaluate("""() => [...document.querySelectorAll('[class*="paginat" i]')]
+                .map(e => e.outerHTML).join('\\n').slice(0, 2000)"""))
         browser.close()
-    return payloads, seen, text
+    return list(found.values()), text
 
 def main():
-    payloads, seen, text = capture()
-    jobs = extract(payloads)
+    jobs, text = capture()
     if not jobs:  # keep the old list; save evidence so the reader can be fixed
-        Path("debug.json").write_text(json.dumps(
-            {"urls": seen, "page_text": text[:5000], "data": payloads}, indent=1)[:200000])
+        Path("debug.json").write_text(json.dumps({"page_text": text[:100000]}, indent=1))
         sys.exit("No jobs found. See debug.json.")
     path = Path("docs/jobs.json")
     old = json.loads(path.read_text()) if path.exists() else {"jobs": []}
