@@ -35,7 +35,16 @@ def capture():
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page()
-        page.goto(URL, wait_until="domcontentloaded", timeout=90000)
+        for attempt in range(1, 4):  # the site is sometimes slow to answer
+            try:
+                page.goto(URL, wait_until="domcontentloaded", timeout=120000)
+                break
+            except Exception as error:
+                print(f"Attempt {attempt} of 3 failed: {str(error).splitlines()[0]}")
+                if attempt == 3:
+                    browser.close()
+                    sys.exit("MIFOTRA did not respond. The old job list is kept; the next run will try again.")
+                time.sleep(60)
         try:
             page.get_by_text("VIEW JOB PROFILE").first.wait_for(timeout=60000)
         except Exception:
