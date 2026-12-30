@@ -1,7 +1,15 @@
 {
- "checked_at": "2026-12-30T12:41:14+00:00",
+ "checked_at": "2026-12-30T23:39:08+00:00",
  "source": "https://recruitment.mifotra.gov.rw/applicant/advertisements",
  "jobs": [
+  {
+   "id": "86a0df0a452c",
+   "title": "System Integration Specialist",
+   "institution": "National Identification Agency (NIDA)",
+   "deadline": "2027-01-07",
+   "posts": "",
+   "first_seen": "2026-12-30T23:39:08+00:00"
+  },
   {
    "id": "d3a3d936a86b",
    "title": "SPIU Coordinator",
@@ -551,22 +559,6 @@
    "title": "Ecosystem Rehabilitation Specialist",
    "institution": "Rwanda Environment Management Authority (REMA)",
    "deadline": "2026-12-31",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "546afcdf6358",
-   "title": "Documentation and Archieves officer",
-   "institution": "Rwanda Law Reform Commission (RLRC)",
-   "deadline": "2026-12-30",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "dab9940d11a7",
-   "title": "Legislative Drafting Specialist",
-   "institution": "Rwanda Law Reform Commission (RLRC)",
-   "deadline": "2026-12-30",
    "posts": "",
    "first_seen": "2026-12-28T06:43:43+00:00"
   }
