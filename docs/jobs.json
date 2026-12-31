@@ -1,7 +1,543 @@
 {
- "checked_at": "2026-12-31T05:55:17+00:00",
+ "checked_at": "2026-12-31T17:48:18+00:00",
  "source": "https://recruitment.mifotra.gov.rw/applicant/advertisements",
  "jobs": [
+  {
+   "id": "db3f979af4b6",
+   "title": "Civil Registration and Notary",
+   "institution": "City Of Kigali (COK)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-31T17:48:18+00:00"
+  },
+  {
+   "id": "03f0b5ac7030",
+   "title": "EAC - SENIOR TRADE OFFICER (TRADE IN SERVICES) (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "ec8e8c7f248f",
+   "title": "EAC - SENIOR SYSTEMS ANALYST (IUCEA)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "619584770201",
+   "title": "EAC - SENIOR RECORDS OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "bf0c4f9af3af",
+   "title": "EAC - SENIOR PUBLIC RELATIONS OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "3bb830848595",
+   "title": "EAC - SENIOR PROCUREMENT OFFICER (LVBC)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "e1a6ae55f051",
+   "title": "EAC - SENIOR PROCUREMENT OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "9e47c46671ff",
+   "title": "EAC - SENIOR PRINCIPAL PLANNING AND RESEARCH OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "8ac8af2b3caf",
+   "title": "EAC - SENIOR PRINCIPAL OFFICER SCIENTIFIC RESEARCH AND DEVELOPMENT (EASTECO)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "2760f700a360",
+   "title": "EAC - SENIOR PRINCIPAL LEGAL OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "1fe1ee5abe95",
+   "title": "EAC - SENIOR LEGAL RESEARCH OFFICER (EACJ)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "1bab96ed859b",
+   "title": "EAC - SENIOR INDUSTRIAL OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "1deeab6e287a",
+   "title": "EAC - SENIOR CLERK ASSISTANT (EALA)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "d31a2b545638",
+   "title": "EAC - SENIOR CAPITAL MARKETS INFRASTRUCTURE ADMINISTRATOR (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "77c883471142",
+   "title": "EAC - SENIOR ANALYST (MERGERS AND ACQUISITIONS) (EACCA)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "03ac4a0cc245",
+   "title": "EAC - SENIOR ANALYST (CARTELS AND MONOPOLIES) (EACCA)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "0189e59229ec",
+   "title": "EAC - SENIOR ADMINISTRATIVE OFFICER (EAKC)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "41307fcace17",
+   "title": "EAC - REGISTRAR (EACJ)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "6c1f9ae8dad7",
+   "title": "EAC - REGISTRAR (EACCA)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "3367e5d68c6b",
+   "title": "EAC - PROTOCOL/CONFERENCE OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "6d0ef1b08093",
+   "title": "EAC - PROCUREMENT OFFICER (IUCEA)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "4ddbab528cfb",
+   "title": "EAC - PRINCIPAL TRADE OFFICER (INTERNATIONAL TRADE) (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "765a489d7fa8",
+   "title": "EAC - PRINCIPAL RESOURCES MOBILISATION OFFICER (LVBC)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "0216caae22ac",
+   "title": "EAC - PRINCIPAL RESEARCH DEVELOPMENT OFFICER (EAKC)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "73b3188773b5",
+   "title": "EAC - PRINCIPAL PROJECTS COORDINATION OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "90080de806a8",
+   "title": "EAC - PRINCIPAL LIBRARIAN (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "35f6f61aaf16",
+   "title": "EAC - PRINCIPAL LEGAL OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "cdf9899d1821",
+   "title": "EAC - PRINCIPAL LABOUR AND EMPLOYMENT OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "079e1cf91970",
+   "title": "EAC - PRINCIPAL INTERNATIONAL RELATIONS OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "b4d62b786426",
+   "title": "EAC - PRINCIPAL INTERNAL AUDITOR (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "97f033288519",
+   "title": "EAC - PRINCIPAL INNOVATION RESEARCH AND DEVELOPMENT OFFICER (EAHRC)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "aa94d7f6c6cf",
+   "title": "EAC - PRINCIPAL INFORMATION AND TECHNOLOGY OFFICER (IUCEA)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "175939ed2e2b",
+   "title": "EAC - PRINCIPAL GENDER AND COMMUNITY DEVELOPMENT OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "19a4a8b330f9",
+   "title": "EAC - PRINCIPAL ENVIRONMENT AND NATURAL RESOURCES OFFICER (LVBC)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "ffb25ace9cde",
+   "title": "EAC - PRINCIPAL ENVIRONMENT AND NATURAL RESOURCES OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "8a647cfd5b60",
+   "title": "EAC - PRINCIPAL ENERGY OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "49b764671060",
+   "title": "EAC - PRINCIPAL ECONOMIST - MONETARY AFFAIRS (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "5a945e6c5fbf",
+   "title": "EAC - PRINCIPAL CUSTOMS OFFICER (TARIFFS AND VALUATION) (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "ce70739b6bd4",
+   "title": "EAC - PRINCIPAL CUSTOMS OFFICER (PROCEDURES AND FACILITATION) (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "d5bcb4573d1b",
+   "title": "EAC - PRINCIPAL CUSTOMS OFFICER (COMPLIANCE AND ENFORCEMENT) (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "57826a4cb676",
+   "title": "EAC - PRINCIPAL CURRICULUM DEVELOPMENT OFFICER (EAKC)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "2e8d4d4174ae",
+   "title": "EAC - PRINCIPAL COMMUNICATIONS OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "081e3b7844a3",
+   "title": "EAC - PRINCIPAL CLERK ASSISTANT (EALA)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "045fd5426ae9",
+   "title": "EAC - PRINCIPAL AGRICULTURAL OFFICER (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "53f0cbe0fc94",
+   "title": "EAC - PRINCIPAL ADMINISTRATIVE OFFICER (EASTECO)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "359928de8c2a",
+   "title": "EAC - PRINCIPAL ACCOUNTANT (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "56363b681c83",
+   "title": "EAC - PERSONAL SECRETARY (EAKC)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "5c903b1c138f",
+   "title": "EAC - LIBRARIAN (EACJ)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "5f64437d70de",
+   "title": "EAC - LEGAL RESEARCH OFFICER (EACJ)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "8281167a5067",
+   "title": "EAC - INVENTORY MANAGEMENT ASSISTANT (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "d27728229f97",
+   "title": "EAC - FRENCH TRANSLATOR (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "80d828cebe4c",
+   "title": "EAC - EXECUTIVE SECRETARY (EAHRC)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "73709922c7d7",
+   "title": "EAC - DIRECTOR TRADE (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "88a15de5b043",
+   "title": "EAC - DIRECTOR SOCIAL SECTORS (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "a8f2c6dc6ff4",
+   "title": "EAC - DIRECTOR PRODUCTIVE SECTORS (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "ed1bae04823c",
+   "title": "EAC - DIRECTOR POLITICAL AND INTERNATIONAL RELATIONS (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "22c1faa19210",
+   "title": "EAC - DIRECTOR MONETARY AFFAIRS (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "4fb37cfb1f1f",
+   "title": "EAC - DIRECTOR GENERAL CORPORATE SERVICES (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "c10873442396",
+   "title": "EAC - DIRECTOR FINANCE (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "2094e9d73b6b",
+   "title": "EAC - COUNSEL TO THE COMMUNITY (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "0443658f5f3f",
+   "title": "EAC - ASSISTANT INFORMATION COMMUNICATION TECHNOLOGY OFFICER (EAKC)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "76d5fb17d08d",
+   "title": "EAC - ACCOUNTS ASSISTANT (LVBC)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "b7b77eff8fca",
+   "title": "EAC - ACCOUNTS ASSISTANT (EASTECO)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "34bf3c0c4670",
+   "title": "EAC - ACCOUNTS ASSISTANT (CASHIER) (EACS)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "e451d5cdc31c",
+   "title": "EAC - ACCOUNTANT (EAKC)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "416c767fc9e4",
+   "title": "EAC - ACCOUNTANT (EAHRC)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
+  {
+   "id": "3f41c1dd3140",
+   "title": "EAC - ACCOUNTANT (EACCA)",
+   "institution": "East African Community (EAC)",
+   "deadline": "2027-01-08",
+   "posts": "",
+   "first_seen": "2026-12-28T06:43:43+00:00"
+  },
   {
    "id": "86a0df0a452c",
    "title": "System Integration Specialist",
@@ -17,534 +553,6 @@
    "deadline": "2027-01-06",
    "posts": "",
    "first_seen": "2026-12-29T17:50:53+00:00"
-  },
-  {
-   "id": "03f0b5ac7030",
-   "title": "EAC - SENIOR TRADE OFFICER (TRADE IN SERVICES) (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "ec8e8c7f248f",
-   "title": "EAC - SENIOR SYSTEMS ANALYST (IUCEA)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "619584770201",
-   "title": "EAC - SENIOR RECORDS OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "bf0c4f9af3af",
-   "title": "EAC - SENIOR PUBLIC RELATIONS OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "3bb830848595",
-   "title": "EAC - SENIOR PROCUREMENT OFFICER (LVBC)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "e1a6ae55f051",
-   "title": "EAC - SENIOR PROCUREMENT OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "9e47c46671ff",
-   "title": "EAC - SENIOR PRINCIPAL PLANNING AND RESEARCH OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "8ac8af2b3caf",
-   "title": "EAC - SENIOR PRINCIPAL OFFICER SCIENTIFIC RESEARCH AND DEVELOPMENT (EASTECO)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "2760f700a360",
-   "title": "EAC - SENIOR PRINCIPAL LEGAL OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "1fe1ee5abe95",
-   "title": "EAC - SENIOR LEGAL RESEARCH OFFICER (EACJ)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "1bab96ed859b",
-   "title": "EAC - SENIOR INDUSTRIAL OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "1deeab6e287a",
-   "title": "EAC - SENIOR CLERK ASSISTANT (EALA)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "d31a2b545638",
-   "title": "EAC - SENIOR CAPITAL MARKETS INFRASTRUCTURE ADMINISTRATOR (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "77c883471142",
-   "title": "EAC - SENIOR ANALYST (MERGERS AND ACQUISITIONS) (EACCA)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "03ac4a0cc245",
-   "title": "EAC - SENIOR ANALYST (CARTELS AND MONOPOLIES) (EACCA)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "0189e59229ec",
-   "title": "EAC - SENIOR ADMINISTRATIVE OFFICER (EAKC)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "41307fcace17",
-   "title": "EAC - REGISTRAR (EACJ)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "6c1f9ae8dad7",
-   "title": "EAC - REGISTRAR (EACCA)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "3367e5d68c6b",
-   "title": "EAC - PROTOCOL/CONFERENCE OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "6d0ef1b08093",
-   "title": "EAC - PROCUREMENT OFFICER (IUCEA)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "4ddbab528cfb",
-   "title": "EAC - PRINCIPAL TRADE OFFICER (INTERNATIONAL TRADE) (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "765a489d7fa8",
-   "title": "EAC - PRINCIPAL RESOURCES MOBILISATION OFFICER (LVBC)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "0216caae22ac",
-   "title": "EAC - PRINCIPAL RESEARCH DEVELOPMENT OFFICER (EAKC)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "73b3188773b5",
-   "title": "EAC - PRINCIPAL PROJECTS COORDINATION OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "90080de806a8",
-   "title": "EAC - PRINCIPAL LIBRARIAN (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "35f6f61aaf16",
-   "title": "EAC - PRINCIPAL LEGAL OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "cdf9899d1821",
-   "title": "EAC - PRINCIPAL LABOUR AND EMPLOYMENT OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "079e1cf91970",
-   "title": "EAC - PRINCIPAL INTERNATIONAL RELATIONS OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "b4d62b786426",
-   "title": "EAC - PRINCIPAL INTERNAL AUDITOR (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "97f033288519",
-   "title": "EAC - PRINCIPAL INNOVATION RESEARCH AND DEVELOPMENT OFFICER (EAHRC)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "aa94d7f6c6cf",
-   "title": "EAC - PRINCIPAL INFORMATION AND TECHNOLOGY OFFICER (IUCEA)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "175939ed2e2b",
-   "title": "EAC - PRINCIPAL GENDER AND COMMUNITY DEVELOPMENT OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "19a4a8b330f9",
-   "title": "EAC - PRINCIPAL ENVIRONMENT AND NATURAL RESOURCES OFFICER (LVBC)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "ffb25ace9cde",
-   "title": "EAC - PRINCIPAL ENVIRONMENT AND NATURAL RESOURCES OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "8a647cfd5b60",
-   "title": "EAC - PRINCIPAL ENERGY OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "49b764671060",
-   "title": "EAC - PRINCIPAL ECONOMIST - MONETARY AFFAIRS (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "5a945e6c5fbf",
-   "title": "EAC - PRINCIPAL CUSTOMS OFFICER (TARIFFS AND VALUATION) (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "ce70739b6bd4",
-   "title": "EAC - PRINCIPAL CUSTOMS OFFICER (PROCEDURES AND FACILITATION) (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "d5bcb4573d1b",
-   "title": "EAC - PRINCIPAL CUSTOMS OFFICER (COMPLIANCE AND ENFORCEMENT) (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "57826a4cb676",
-   "title": "EAC - PRINCIPAL CURRICULUM DEVELOPMENT OFFICER (EAKC)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "2e8d4d4174ae",
-   "title": "EAC - PRINCIPAL COMMUNICATIONS OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "081e3b7844a3",
-   "title": "EAC - PRINCIPAL CLERK ASSISTANT (EALA)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "045fd5426ae9",
-   "title": "EAC - PRINCIPAL AGRICULTURAL OFFICER (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "53f0cbe0fc94",
-   "title": "EAC - PRINCIPAL ADMINISTRATIVE OFFICER (EASTECO)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "359928de8c2a",
-   "title": "EAC - PRINCIPAL ACCOUNTANT (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "56363b681c83",
-   "title": "EAC - PERSONAL SECRETARY (EAKC)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "5c903b1c138f",
-   "title": "EAC - LIBRARIAN (EACJ)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "5f64437d70de",
-   "title": "EAC - LEGAL RESEARCH OFFICER (EACJ)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "8281167a5067",
-   "title": "EAC - INVENTORY MANAGEMENT ASSISTANT (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "d27728229f97",
-   "title": "EAC - FRENCH TRANSLATOR (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "80d828cebe4c",
-   "title": "EAC - EXECUTIVE SECRETARY (EAHRC)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "73709922c7d7",
-   "title": "EAC - DIRECTOR TRADE (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "88a15de5b043",
-   "title": "EAC - DIRECTOR SOCIAL SECTORS (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "a8f2c6dc6ff4",
-   "title": "EAC - DIRECTOR PRODUCTIVE SECTORS (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "ed1bae04823c",
-   "title": "EAC - DIRECTOR POLITICAL AND INTERNATIONAL RELATIONS (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "22c1faa19210",
-   "title": "EAC - DIRECTOR MONETARY AFFAIRS (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "4fb37cfb1f1f",
-   "title": "EAC - DIRECTOR GENERAL CORPORATE SERVICES (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "c10873442396",
-   "title": "EAC - DIRECTOR FINANCE (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "2094e9d73b6b",
-   "title": "EAC - COUNSEL TO THE COMMUNITY (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "0443658f5f3f",
-   "title": "EAC - ASSISTANT INFORMATION COMMUNICATION TECHNOLOGY OFFICER (EAKC)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "76d5fb17d08d",
-   "title": "EAC - ACCOUNTS ASSISTANT (LVBC)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "b7b77eff8fca",
-   "title": "EAC - ACCOUNTS ASSISTANT (EASTECO)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "34bf3c0c4670",
-   "title": "EAC - ACCOUNTS ASSISTANT (CASHIER) (EACS)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "e451d5cdc31c",
-   "title": "EAC - ACCOUNTANT (EAKC)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "416c767fc9e4",
-   "title": "EAC - ACCOUNTANT (EAHRC)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "3f41c1dd3140",
-   "title": "EAC - ACCOUNTANT (EACCA)",
-   "institution": "East African Community (EAC)",
-   "deadline": "2027-01-04",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
   },
   {
    "id": "4b8b6544e0d2",
