@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T17:48:18+00:00",
+ "checked_at": "2027-01-01T01:20:10+00:00",
  "source": "https://recruitment.mifotra.gov.rw/applicant/advertisements",
  "jobs": [
   {
@@ -553,22 +553,6 @@
    "deadline": "2027-01-06",
    "posts": "",
    "first_seen": "2026-12-29T17:50:53+00:00"
-  },
-  {
-   "id": "4b8b6544e0d2",
-   "title": "Ecosystem- Based Restoration Approach for the Nyumgwe- Ruhango Corridor Project Manager",
-   "institution": "Rwanda Environment Management Authority (REMA)",
-   "deadline": "2026-12-31",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
-  },
-  {
-   "id": "b705788b4b15",
-   "title": "Ecosystem Rehabilitation Specialist",
-   "institution": "Rwanda Environment Management Authority (REMA)",
-   "deadline": "2026-12-31",
-   "posts": "",
-   "first_seen": "2026-12-28T06:43:43+00:00"
   }
  ]
 }
